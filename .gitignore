@@ -2,3 +2,16 @@ __pycache__/
 *.pyc
 .venv/
 .env
+.env.*
+
+# Editor settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# OS junk
+.DS_Store
+Thumbs.db
